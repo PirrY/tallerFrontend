@@ -1,1 +1,3 @@
 1. El error esta en las lineas {age && <p> Edad </p>} y la linea justo debajo, dentro de esos corchetes no deverían ir elementos de html sinó llamados a funciones o variables, no es directamente un error sinó una mala práctica.
+
+2. El error es que en vez de una peticion de tipo POST debería ser de tipo GET, ya que espera recibir de respuesta los productos. Si products es NULL cuando hace el map, no encuentra ningun elemento para mapear a product dentro de products y por tanto no ejecuta el <div>, de esta manera no hay error.
