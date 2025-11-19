@@ -1,0 +1,1 @@
+1. El error esta en las lineas {age && <p> Edad </p>} y la linea justo debajo, dentro de esos corchetes no deverían ir elementos de html sinó llamados a funciones o variables, no es directamente un error sinó una mala práctica.
