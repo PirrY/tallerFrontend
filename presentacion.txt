@@ -18,6 +18,6 @@ Sección B:
 
 6. Para proteger una ruta se puede utilizar Middleware y también politicas de CORS para decir desde que direcciónes se puede conectar a una ruta específica. 
 
-7. Un HOC es un componente de alto nivel, sus siglas significan Higher Order Component.
+7. Un HOC es un componente de alto nivel, sus siglas significan Higher Order Component. Y basicamente es un una función que recibe un componente y devuelve el componente con lógica adicionál.
 
 
