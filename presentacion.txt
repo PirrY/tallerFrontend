@@ -3,3 +3,21 @@
 2. El error es que en vez de una peticion de tipo POST debería ser de tipo GET, ya que espera recibir de respuesta los productos. Si products es NULL cuando hace el map, no encuentra ningun elemento para mapear a product dentro de products y por tanto no ejecuta el <div>, de esta manera no hay error.
 
 3. El componente no se muestra, porque la respuesta del get está dando error. La respuesta en json es vacio, pero igual es un arreglo con 0 elementos y map se puede ejecutar
+
+Sección B:
+
+1. la declaración use client se utiliza para poder utilizar logica de maquina (hooks) que se van a ejecutar en el lado del cliente y no el servidor.
+
+2. layout.tsx sirve para tener una serie de elementows comunes que van a tener todas las paginas que se rendericen en la misma ruta que el layout.tsx, incluso podemos anidar dentro de varias carpetas varios.
+
+3. No es un archivo sinó una notación distinta para la carpeta que contiene esta ruta dinamica, la carpeta debe de tener el nombre dentro de corchetes de esta manera [id], asi si nuestra pagina está en la ruta productos/[id], la ruta productos/1 nos renderiza la ruta dinámica.
+
+4. ReactHookForms para la toma de los datos y zod.
+
+5. El zodResolver es una implementación de una librería para Validar esquemas de datos 
+
+6. Para proteger una ruta se puede utilizar Middleware y también politicas de CORS para decir desde que direcciónes se puede conectar a una ruta específica. 
+
+7. Un HOC es un componente de alto nivel, sus siglas significan Higher Order Component.
+
+
